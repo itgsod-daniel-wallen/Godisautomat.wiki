@@ -14,17 +14,17 @@ använda index för att kolla på värdet på en position
 letters = [2] #=> “c” #om man skriver 2 retuneras “c”
 ```
 ```ruby
-letters <<“d” (“d” hamnar längst bak)
+letters <<“d” #“d” hamnar längst bak
 ```
 ```ruby
-letters.insert(0,”a”) ("a" hamnar längst fram och inget tas bort)
+letters.insert(0,”a”) #"a" hamnar längst fram och inget tas bort
 ```
 ```ruby
 letters.delete_at(2)
 ```
 ```ruby
-letters.pop (tar bort sista)
+letters.pop #tar bort sista
 ```
 ```ruby
-letters.shift (tar bort första)
+letters.shift #tar bort första
 ```
