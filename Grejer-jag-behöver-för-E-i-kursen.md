@@ -1,6 +1,7 @@
 Saker jag inte kan i programmering
 
 Listor/Array iterera över en lista och göra något med varje sak i listan,
+
 ´´´ruby
 letters =[“a”,”b”,”c”]
 letters each do |letter|
